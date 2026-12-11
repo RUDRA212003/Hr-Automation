@@ -31,6 +31,11 @@ A full-stack React and FastAPI application for managing HR contacts, previewing 
 - Node.js 20+ and npm
 - A Gmail account with **2-Step Verification** enabled and a **Gmail App Password**
 
+## Quick Start (Windows Double-Click)
+
+Double-click **`start-app.bat`** in the project root folder (`R:\HR Email Automation\start-app.bat`).
+It automatically frees any existing `8000`/`5173` processes, starts both the FastAPI backend and Vite frontend in separate windows, and opens `http://localhost:5173` in your browser.
+
 ## Setup Guide
 
 ### 1. Clone the Repository
